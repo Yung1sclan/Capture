@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+<PropertyGroup>
+<OutputType>WinExe</OutputType><TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+<UseWPF>true</UseWPF><EnableDefaultItems>false</EnableDefaultItems>
+<AssemblyName>Capture</AssemblyName>
+<ApplicationIcon>Source\$(AssemblyName)\$(AssemblyName).ico</ApplicationIcon>
+
+</PropertyGroup>
+<ItemGroup>
+  <Page Include="Theme.xaml" />
+  <Compile Include="*.cs;Source\*\*.cs" />
+  <Resource Include="*.ttf" />
+  <Resource Include="Source\*\*.ico" Link="%(Filename)%(Extension)" />
+</ItemGroup>
+
+</Project>
+
+
