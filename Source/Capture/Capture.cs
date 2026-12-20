@@ -258,7 +258,7 @@ partial class Desk
         var result=new byte[pixels.Length];joined.CopyPixels(result,1600,0);
         check(joined.PixelHeight==300 && pixels.SequenceEqual(result),"Scrolling stitch matches original pixels");
         try{JoinCapture(top,top);throw new Exception("Duplicate accepted");}catch(IOException){check(true,"Duplicate frame rejected");}
-        check(Path.GetFileName(SuiteApp("DropZone")) == "DropZone.exe" && Path.GetFileName(SuiteApp("Universal Converter")) == "Universal Converter.exe", "Export app paths");
+        check(Path.GetFileName(SuiteApp("DropZone")) == "DropZone.exe" && (Path.GetFileName(SuiteApp("Universal Converter")) is "Universal Converter.exe" or "Universal-Converter.exe"), "Export app paths");
         var size=CapNative.Desktop();
         check(CapNative.Windows(size).Count>0,"Visible window bounds available");
         var crop=new CroppedBitmap(bitmap,new Int32Rect(40,39,65,15));

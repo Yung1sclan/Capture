@@ -2,7 +2,19 @@
 
 Capture, annotate and search screenshots with Windows OCR.
 
+## Download
+
+[![Download Capture for Windows x64](download.svg)](https://github.com/Yung1sclan/Capture/releases/latest/download/Capture.exe)
+
+Download `Capture.exe` and run it on Windows 10 (2004 or later) or Windows 11 x64. .NET is included. The executable is unsigned.
+
+Keep companion EXEs in the same dedicated folder with their original download names to enable app shortcuts.
+
+[Release notes and SHA-256](https://github.com/Yung1sclan/Capture/releases/latest)
+
 ## Build and run
+
+To reproduce the portable build, run `./publish.ps1` with the .NET 8 SDK in PowerShell 7. The result is `bin/Capture.exe`.
 
 Use Windows 10 (2004 or newer) or Windows 11, the .NET 8 SDK and PowerShell 7. Run `./build.ps1` from the repository root.
 
